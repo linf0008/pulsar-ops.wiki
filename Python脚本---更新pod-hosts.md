@@ -2,6 +2,9 @@
 
 https://towardsdatascience.com/writing-yaml-files-with-python-a6a7fc6ed6c3
 
+k8s中服务添加hosts及一键转换脚本
+https://cloud.tencent.com/developer/article/1670996?
+
 ### Python代码
 读取hostname和ip对应的csv文件后，生成host-values.yaml文件，然后以下命令更新集群
 
